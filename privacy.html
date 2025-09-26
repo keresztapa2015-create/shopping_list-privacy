@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Privacy Policy – Shopping_list app</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>
+  :root { --fg:#0f172a; --muted:#475569; --bg:#ffffff; --card:#f8fafc; --brand:#3b82f6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e5e7eb; --muted:#9ca3af; --bg:#0b0f19; --card:#0f172a; --brand:#60a5fa; }
+  }
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+  .wrap{max-width:860px;margin:0 auto;padding:24px}
+  header{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+  h1{font-size:1.8rem;margin:0}
+  .card{background:var(--card);border-radius:14px;padding:18px;border:1px solid rgba(0,0,0,.06)}
+  .muted{color:var(--muted)}
+  select{appearance:none;padding:10px 14px;border-radius:10px;border:1px solid rgba(0,0,0,.12);background:var(--bg);color:var(--fg)}
+  h2{margin-top:1.4em;font-size:1.25rem}
+  ul{margin:0 0 1rem 1.1rem}
+  footer{margin-top:28px;font-size:.9rem}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .lang{display:none}
+  .lang.active{display:block}
+  .tag{display:inline-block;padding:.2rem .55rem;border-radius:.6rem;background:rgba(59,130,246,.1);color:var(--brand);font-weight:600;font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="tag">Shopping Sync</div>
+      <h1>Privacy Policy</h1>
+      <div class="muted" id="updated">Last updated: 2025-09-24</div>
+    </div>
+    <label>
+      <span class="muted" style="display:block;font-size:.85rem">Language / Nyelv</span>
+      <select id="lang">
+        <option value="en">English</option>
+        <option value="hu">Magyar</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="ru">Русский</option>
+      </select>
+    </label>
+  </header>
+
+  <!-- EN -->
+  <section class="card lang" id="lang-en" aria-label="English">
+    <h2>Overview</h2>
+    <p>This page explains how the “Shopping_list” app handles your data. It is a plain-language summary for the Google Play / App Store listing. <strong>We do not sell your data.</strong></p>
+
+    <h2>What we store</h2>
+    <ul>
+      <li>Shared-list content only: item text and done/undone state.</li>
+      <li>List identifier you enter and a <em>hashed</em> passcode (we never store the plain passcode).</li>
+      <li>Timestamps: created/updated and an expiry field (TTL).</li>
+    </ul>
+
+    <h2>What we do not store</h2>
+    <ul>
+      <li>No name, email, phone number, precise location, contacts, or advertising IDs.</li>
+      <li>No audio is saved. Voice input only fills the text field on your device.</li>
+    </ul>
+
+    <h2>How sync works</h2>
+    <ul>
+      <li>Anonymous sign-in (Firebase Auth) is used for collaboration.</li>
+      <li>Data travels over HTTPS and is stored in Google Cloud Firestore.</li>
+    </ul>
+
+    <h2>Retention & deletion (TTL)</h2>
+    <p>Lists are automatically deleted after inactivity: <strong>at most 7 days</strong> after the last update (Time-To-Live). You can delete earlier by disconnecting the list or clearing items in the app.</p>
+
+    <h2>Access control & security</h2>
+    <ul>
+      <li>Only members of a list can read/write its items (Firestore Security Rules).</li>
+      <li>Passcodes are verified server-side; only hashes are stored.</li>
+      <li>Transport security via TLS/HTTPS.</li>
+    </ul>
+
+    <h2>Sharing & selling</h2>
+    <p>We do <strong>not</strong> sell data and do <strong>not</strong> share it with third parties.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>Use the app offline without cloud sync (no cloud data is created).</li>
+      <li>Disconnect a list or clear items to remove data sooner.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>For questions or immediate deletion help, use the developer contact on the store listing.</p>
+
+    <p class="muted" style="font-size:.9rem">This document is informational and not legal advice.</p>
+  </section>
+
+  <!-- HU -->
+  <section class="card lang" id="lang-hu" aria-label="Magyar">
+    <h2>Áttekintés</h2>
+    <p>Ez a tájékoztató leírja, hogyan kezeli a „Shopping_list” az adatokat. <strong>Nem értékesítünk adatot.</strong></p>
+
+    <h2>Mit tárolunk</h2>
+    <ul>
+      <li>Csak a megosztott lista tartalma: tétel szöveg és kész/aktív állapot.</li>
+      <li>Az általad megadott lista-azonosító és a <em>hash-elt</em> jelszó (a jelszó nem kerül tárolásra).</li>
+      <li>Időbélyegek: létrehozás/módosítás és lejárat (TTL).</li>
+    </ul>
+
+    <h2>Mit nem tárolunk</h2>
+    <ul>
+      <li>Nincs név, e-mail, telefonszám, pontos helyadat, névjegyek vagy hirdetési azonosító.</li>
+      <li>Hangot nem mentünk. A hangbevitel csak a szövegmező kitöltésére szolgál az eszközön.</li>
+    </ul>
+
+    <h2>Szinkron működése</h2>
+    <ul>
+      <li>Együttműködéshez anonim bejelentkezést (Firebase Auth) használunk.</li>
+      <li>Az adatforgalom HTTPS-en zajlik, a tárolás a Google Cloud Firestore-ban történik.</li>
+    </ul>
+
+    <h2>Megőrzés és törlés (TTL)</h2>
+    <p>Inaktivitás esetén a listák <strong>legkésőbb 7 nap</strong> után automatikusan törlődnek (TTL). Előbb is törölheted a listát leválasztással vagy a tételek törlésével az appban.</p>
+
+    <h2>Hozzáférés és biztonság</h2>
+    <ul>
+      <li>Csak a lista tagjai olvashatják/szerkeszthetik a tételeket (Firestore Security Rules).</li>
+      <li>Jelszó-ellenőrzés szerveroldalon történik; csak hash kerül tárolásra.</li>
+      <li>Adatátvitel TLS/HTTPS védelemmel.</li>
+    </ul>
+
+    <h2>Megosztás és értékesítés</h2>
+    <p>Adatot <strong>nem osztunk meg</strong> és <strong>nem értékesítünk</strong> harmadik félnek.</p>
+
+    <h2>Lehetőségeid</h2>
+    <ul>
+      <li>Használhatod felhő nélkül, offline módban (nem keletkezik felhős adat).</li>
+      <li>Leválaszthatod a listát vagy törölheted a tételeket a gyorsabb törléshez.</li>
+    </ul>
+
+    <h2>Kapcsolat</h2>
+    <p>Kérdés vagy azonnali törlési igény esetén használd a fejlesztői kapcsolatot az áruház adatlapján.</p>
+
+    <p class="muted" style="font-size:.9rem">Ez a dokumentum tájékoztató jellegű, nem minősül jogi tanácsadásnak.</p>
+  </section>
+
+  <!-- FR -->
+  <section class="card lang" id="lang-fr" aria-label="Français">
+    <h2>Vue d’ensemble</h2>
+    <p>Cette page explique comment « Shopping_list » gère vos données. <strong>Aucune vente de données.</strong></p>
+
+    <h2>Ce que nous stockons</h2>
+    <ul>
+      <li>Uniquement le contenu de la liste partagée : texte des éléments et état coché/décoché.</li>
+      <li>Identifiant de liste saisi et mot de passe <em>haché</em> (jamais en clair).</li>
+      <li>Horodatages : création/mise à jour et date d’expiration (TTL).</li>
+    </ul>
+
+    <h2>Ce que nous ne stockons pas</h2>
+    <ul>
+      <li>Aucun nom, e-mail, téléphone, localisation précise, contacts ni identifiants publicitaires.</li>
+      <li>Aucun audio enregistré. La voix sert uniquement à remplir le champ texte sur l’appareil.</li>
+    </ul>
+
+    <h2>Synchronisation</h2>
+    <ul>
+      <li>Connexion anonyme (Firebase Auth) pour la collaboration.</li>
+      <li>Transfert via HTTPS ; stockage sur Google Cloud Firestore.</li>
+    </ul>
+
+    <h2>Conservation & suppression (TTL)</h2>
+    <p>Suppression automatique après inactivité : <strong>au plus 7 jours</strong> après la dernière mise à jour (TTL). Suppression plus tôt possible en vous déconnectant de la liste ou en effaçant ses éléments.</p>
+
+    <h2>Accès & sécurité</h2>
+    <ul>
+      <li>Seuls les membres d’une liste peuvent lire/écrire ses éléments (Firestore Security Rules).</li>
+      <li>Vérification des mots de passe côté serveur ; seuls les hachages sont stockés.</li>
+      <li>Sécurité de transport via TLS/HTTPS.</li>
+    </ul>
+
+    <h2>Partage & vente</h2>
+    <p>Pas de partage ni de vente à des tiers.</p>
+
+    <h2>Vos choix</h2>
+    <ul>
+      <li>Utiliser l’app hors ligne sans synchronisation cloud.</li>
+      <li>Se déconnecter de la liste ou effacer les éléments pour supprimer plus tôt.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Pour toute question ou suppression immédiate, utilisez le contact du développeur figurant sur la fiche de l’application.</p>
+
+    <p class="muted" style="font-size:.9rem">Document informatif, non constitutif de conseil juridique.</p>
+  </section>
+
+  <!-- DE -->
+  <section class="card lang" id="lang-de" aria-label="Deutsch">
+    <h2>Überblick</h2>
+    <p>Diese Seite erklärt, wie „Shopping_list“ Ihre Daten verarbeitet. <strong>Kein Datenverkauf.</strong></p>
+
+    <h2>Was wir speichern</h2>
+    <ul>
+      <li>Nur geteilte Listeninhalte: Text der Einträge und erledigt/offen.</li>
+      <li>Die eingegebene Listenkennung und ein <em>gehashter</em> Zugangscode.</li>
+      <li>Zeitstempel: erstellt/aktualisiert und Ablaufzeit (TTL).</li>
+    </ul>
+
+    <h2>Was wir nicht speichern</h2>
+    <ul>
+      <li>Kein Name, keine E-Mail, Telefonnummer, genaue Standortdaten, Kontakte oder Werbe-IDs.</li>
+      <li>Keine Audioaufnahmen. Spracheingabe füllt nur das Textfeld auf dem Gerät.</li>
+    </ul>
+
+    <h2>Synchronisation</h2>
+    <ul>
+      <li>Anonyme Anmeldung (Firebase Auth) für Zusammenarbeit.</li>
+      <li>Übertragung via HTTPS, Speicherung in Google Cloud Firestore.</li>
+    </ul>
+
+    <h2>Aufbewahrung & Löschung (TTL)</h2>
+    <p>Automatische Löschung bei Inaktivität: <strong>spätestens 7 Tage</strong> nach der letzten Änderung (TTL). Frühere Löschung durch Trennen der Liste oder Löschen der Einträge.</p>
+
+    <h2>Zugriff & Sicherheit</h2>
+    <ul>
+      <li>Nur Mitglieder der Liste dürfen lesen/schreiben (Firestore Security Rules).</li>
+      <li>Passcodes werden serverseitig geprüft; es werden nur Hashes gespeichert.</li>
+      <li>Transportverschlüsselung über TLS/HTTPS.</li>
+    </ul>
+
+    <h2>Weitergabe & Verkauf</h2>
+    <p>Keine Weitergabe oder Verkauf an Dritte.</p>
+
+    <h2>Ihre Wahlmöglichkeiten</h2>
+    <ul>
+      <li>Nutzung ohne Cloud-Sync (offline).</li>
+      <li>Trennen der Liste oder Löschen der Einträge zur früheren Entfernung.</li>
+    </ul>
+
+    <h2>Kontakt</h2>
+    <p>Bei Fragen oder für sofortige Löschung: Kontakt über den Store-Eintrag.</p>
+
+    <p class="muted" style="font-size:.9rem">Kein Rechtsrat; rein informativ.</p>
+  </section>
+
+  <!-- ES -->
+  <section class="card lang" id="lang-es" aria-label="Español">
+    <h2>Resumen</h2>
+    <p>Esta página explica cómo «Shopping Sync» trata tus datos. <strong>No vendemos datos.</strong></p>
+
+    <h2>Qué almacenamos</h2>
+    <ul>
+      <li>Solo datos de listas compartidas: texto de los ítems y marcado/desmarcado.</li>
+      <li>Identificador de lista introducido y contraseña <em>con hash</em>.</li>
+      <li>Marcas de tiempo: creación/actualización y caducidad (TTL).</li>
+    </ul>
+
+    <h2>Qué no almacenamos</h2>
+    <ul>
+      <li>Sin nombre, correo, teléfono, ubicación precisa, contactos ni ID publicitarios.</li>
+      <li>No se guarda audio. La voz solo rellena el campo de texto en tu dispositivo.</li>
+    </ul>
+
+    <h2>Sincronización</h2>
+    <ul>
+      <li>Inicio de sesión anónimo (Firebase Auth) para colaborar.</li>
+      <li>Datos por HTTPS y almacenados en Google Cloud Firestore.</li>
+    </ul>
+
+    <h2>Conservación y eliminación (TTL)</h2>
+    <p>Eliminación automática por inactividad: <strong>máximo 7 días</strong> tras la última actualización (TTL). Puedes eliminar antes desconectando la lista o borrando los ítems.</p>
+
+    <h2>Acceso y seguridad</h2>
+    <ul>
+      <li>Solo los miembros pueden leer/escribir los ítems (Firestore Security Rules).</li>
+      <li>Contraseñas verificadas en el servidor; solo se guardan hashes.</li>
+      <li>Seguridad de transporte mediante TLS/HTTPS.</li>
+    </ul>
+
+    <h2>Compartición y venta</h2>
+    <p>No compartimos ni vendemos datos a terceros.</p>
+
+    <h2>Tus opciones</h2>
+    <ul>
+      <li>Uso sin sincronización en la nube (offline).</li>
+      <li>Desconectarte de la lista o borrar ítems para eliminarlos antes.</li>
+    </ul>
+
+    <h2>Contacto</h2>
+    <p>Para dudas o borrado inmediato, usa el contacto del desarrollador en la ficha de la app.</p>
+
+    <p class="muted" style="font-size:.9rem">Documento informativo; no es asesoramiento legal.</p>
+  </section>
+
+  <!-- RU -->
+  <section class="card lang" id="lang-ru" aria-label="Русский">
+    <h2>Обзор</h2>
+    <p>Здесь описано, как «Shopping_list» обрабатывает данные. <strong>Мы не продаём данные.</strong></p>
+
+    <h2>Что мы храним</h2>
+    <ul>
+      <li>Только данные общей списка: текст пунктов и отмечен/не отмечен.</li>
+      <li>Введённый идентификатор списка и <em>хэшированный</em> пароль.</li>
+      <li>Метки времени: создание/обновление и срок истечения (TTL).</li>
+    </ul>
+
+    <h2>Чего мы не храним</h2>
+    <ul>
+      <li>Нет имени, e-mail, телефона, точной геолокации, контактов или рекламных ID.</li>
+      <li>Аудио не сохраняется. Голос только заполняет текстовое поле на устройстве.</li>
+    </ul>
+
+    <h2>Синхронизация</h2>
+    <ul>
+      <li>Анонимная авторизация (Firebase Auth) для совместной работы.</li>
+      <li>Передача по HTTPS; хранение в Google Cloud Firestore.</li>
+    </ul>
+
+    <h2>Хранение и удаление (TTL)</h2>
+    <p>Авто-удаление при неактивности: <strong>не позднее 7 дней</strong> после последнего изменения (TTL). Можно удалить раньше — отключив список или очистив пункты.</p>
+
+    <h2>Доступ и безопасность</h2>
+    <ul>
+      <li>Только участники списка читают/пишут пункты (Firestore Security Rules).</li>
+      <li>Проверка пароля на сервере; хранятся только хэши.</li>
+      <li>Защищённая передача (TLS/HTTPS).</li>
+    </ul>
+
+    <h2>Передача и продажа</h2>
+    <p>Нет передачи и продажи третьим лицам.</p>
+
+    <h2>Ваш выбор</h2>
+    <ul>
+      <li>Использование без облачной синхронизации (офлайн).</li>
+      <li>Отключите список или очистите пункты для раннего удаления.</li>
+    </ul>
+
+    <h2>Контакты</h2>
+    <p>По вопросам или для немедленного удаления — свяжитесь с разработчиком через страницу приложения в магазине.</p>
+
+    <p class="muted" style="font-size:.9rem">Информационный документ, не является юридической консультацией.</p>
+  </section>
+
+  <footer class="muted">
+    © 2025 Shopping_list • This page is informational and not legal advice.
+  </footer>
+</div>
+
+<script>
+  const sel = document.getElementById('lang');
+  const blocks = [...document.querySelectorAll('.lang')];
+  function show(lang) {
+    blocks.forEach(b => b.classList.remove('active'));
+    const el = document.getElementById('lang-' + lang) || document.getElementById('lang-en');
+    el.classList.add('active');
+    sel.value = lang;
+    localStorage.setItem('pp_lang', lang);
+    history.replaceState(null, '', '#' + lang);
+  }
+  // init: from hash -> localStorage -> navigator.language
+  (function init(){
+    const fromHash = location.hash.replace('#','').trim();
+    const stored = localStorage.getItem('pp_lang');
+    const nav = (navigator.language || 'en').slice(0,2);
+    const pick = ['en','hu','fr','de','es','ru'].includes(fromHash) ? fromHash
+               : ['en','hu','fr','de','es','ru'].includes(stored) ? stored
+               : ['hu','en','fr','de','es','ru'].includes(nav) ? nav
+               : 'en';
+    show(pick);
+  })();
+  sel.addEventListener('change', e => show(e.target.value));
+</script>
+</body>
+</html>
